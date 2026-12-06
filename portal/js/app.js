@@ -107,6 +107,7 @@ const app = createApp({
                     @click.stop
                 >
                     <p>🔒 點進去要先用 Google 帳號登入，只有已經加入名單的帳號能用。</p>
+                    <p v-if="app.demo_url">沒有帳號也可以先試用 <a :href="app.demo_url">示範版</a>（範例詞庫，不用登入）。</p>
                     <p>想使用的話，請寫信到 <a :href="'mailto:scsnake@gmail.com?subject=' + encodeURIComponent('申請使用「' + app.title + '」')">scsnake@gmail.com</a>，告訴我你的 Gmail 帳號。</p>
                 </div>
             </li>
